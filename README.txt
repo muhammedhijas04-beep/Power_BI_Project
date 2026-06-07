@@ -2,7 +2,7 @@ Predictive Maintenance System — Machine Failure & Anomaly Detection
 
 This project is a complete end-to-end Predictive Maintenance System built using real industrial-style sensor data.
 
-**It includes:**
+It includes:
 
 ✔ Machine Learning (Random Forest Classification)
 ✔ Anomaly Detection (Isolation Forest)
@@ -15,7 +15,7 @@ This project is a complete end-to-end Predictive Maintenance System built using 
 The goal is to detect machine failures early, reduce downtime, and assist maintenance teams in taking proactive actions.
 
 
-**Machine Learning Workflow**
+Machine Learning Workflow
 
 1 Data Cleaning & Preprocessing
 
@@ -45,7 +45,7 @@ Binary tool wear classification
 
 3 Failure Prediction Model
 
-**Algorithm used:**
+Algorithm used:
 
 ✔ Random Forest Classifier
 
