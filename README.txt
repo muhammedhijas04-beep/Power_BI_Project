@@ -2,7 +2,7 @@ Predictive Maintenance System — Machine Failure & Anomaly Detection
 
 This project is a complete end-to-end Predictive Maintenance System built using real industrial-style sensor data.
 
-It includes:
+**It includes:**
 
 ✔ Machine Learning (Random Forest Classification)
 ✔ Anomaly Detection (Isolation Forest)
@@ -15,45 +15,7 @@ It includes:
 The goal is to detect machine failures early, reduce downtime, and assist maintenance teams in taking proactive actions.
 
 
-Project Structure
-
-Predictive_Maintenance_Project/
-│
-├── app.py                               # Streamlit UI Application
-│
-├── notebooks/
-│   └── Predictive_Maintenance.ipynb     # EDA, Feature Engineering, Model Training
-│
-├── models/
-│   ├── Final_Failure_model.pkl          # Full Failure Prediction Pipeline (preprocessing + model)
-│   ├── Isolation_Forest_Model.pkl       # Anomaly Detection Model
-│   └── iso_features.json                # Sensor columns used for Isolation Forest
-│
-├── data/
-│   ├── raw/
-│   │   └── sensor.csv                   # Raw Sensor Data
-│   └── processed/
-│       └── processed_data.csv           # Dataset after feature engineering
-│
-├── figures/
-│   ├── boxplots/
-│   ├── histograms/
-│   ├── ui_screenshots/
-│   │   ├── dashboard.png
-│   │   ├── prediction_page.png
-│   │   ├── visualization_page1.png
-│   │   ├── visualization_page2.png
-│   │   └── about_page.png
-│   ├── correlation_heatmap.png
-│   ├── machine_failure.png
-│   ├── pairplot.png
-│   └── scatterplot.png
-│
-│
-└── README.md
-
-
-Machine Learning Workflow
+**Machine Learning Workflow**
 
 1 Data Cleaning & Preprocessing
 
@@ -83,7 +45,7 @@ Binary tool wear classification
 
 3 Failure Prediction Model
 
-Algorithm used:
+**Algorithm used:**
 
 ✔ Random Forest Classifier
 
