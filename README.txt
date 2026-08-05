@@ -1,197 +1,398 @@
-Predictive Maintenance System — Machine Failure & Anomaly Detection
+<div align="center">
 
-This project is a complete end-to-end Predictive Maintenance System built using real industrial-style sensor data.
+# 🔧 Predictive Maintenance System
 
-It includes:
+> **End-to-end Machine Failure Prediction and Anomaly Detection using Machine Learning with an Interactive Streamlit Dashboard.**
 
-✔ Machine Learning (Random Forest Classification)
-✔ Anomaly Detection (Isolation Forest)
-✔ Full Preprocessing + Feature Engineering Pipeline
-✔ Streamlit UI Dashboard
-✔ Failure probability predictions
-✔ Visualizations & insights
-✔ Exportable outputs
+<!-- Replace with your banner -->
+![Project Banner](figures/ui_screenshots/banner.png)
 
-The goal is to detect machine failures early, reduce downtime, and assist maintenance teams in taking proactive actions.
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit)
+![License](https://img.shields.io/badge/License-MIT-green)
+![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen)
+![Build](https://img.shields.io/badge/Build-Passing-success)
 
+</div>
 
-Machine Learning Workflow
+---
 
-1 Data Cleaning & Preprocessing
+# 📖 Overview
 
-Missing-value handling
+Modern manufacturing industries generate thousands of machine sensor readings every day. Detecting failures only after they occur results in costly downtime, maintenance expenses, and production losses.
 
-Outlier detection
+This project presents an **end-to-end Predictive Maintenance System** that combines supervised and unsupervised machine learning techniques to identify potential machine failures before they happen.
 
-Column standardization
+The application includes a complete data science workflow—from exploratory data analysis and feature engineering to model training and deployment through an interactive **Streamlit dashboard**.
 
-Categorical encoding
+---
 
-Pipeline built using ColumnTransformer
+# ✨ Key Features
 
-2 Feature Engineering
+- **🔍 Machine Failure Prediction** — Predicts the probability of machine failure using a Random Forest classification pipeline.
+- **⚠️ Anomaly Detection** — Detects abnormal machine behavior using Isolation Forest before failures occur.
+- **🧠 Feature Engineering Pipeline** — Automatically creates intelligent features to improve prediction performance.
+- **📊 Interactive Dashboard** — Upload datasets, visualize sensor behavior, generate predictions, and download results.
+- **📈 Industrial Data Visualization** — Explore distributions, correlations, trends, and sensor relationships.
+- **📥 Export Predictions** — Download prediction results as CSV for further analysis or reporting.
 
-Created intelligent features that improve ML accuracy:
+---
 
-Temperature difference
+# 🛠️ Tech Stack
 
-Torque per RPM
+| Category | Technology | Purpose |
+|-----------|------------|----------|
+| Programming Language | Python 3.12 | Core development |
+| Machine Learning | Scikit-Learn | Classification & Anomaly Detection |
+| Data Processing | Pandas | Data manipulation |
+| Numerical Computing | NumPy | Mathematical operations |
+| Visualization | Matplotlib | Charts and plots |
+| Dashboard | Streamlit | Interactive web application |
+| Model Serialization | Joblib | Save & load trained models |
+| Notebook | Jupyter Notebook | EDA and model development |
+| Version Control | Git & GitHub | Source code management |
 
-Interaction feature: TempDiff_x_ToolWear
+---
 
-Z-score based anomaly indicators
+# 📂 Project Structure
 
-Binary tool wear classification
+```text
+Predictive_Maintenance_Project/
+│
+├── app.py
+│
+├── notebooks/
+│   └── Predictive_Maintenance.ipynb
+│
+├── models/
+│   ├── Final_Failure_model.pkl
+│   ├── Isolation_Forest_Model.pkl
+│   └── iso_features.json
+│
+├── data/
+│   ├── raw/
+│   │   └── sensor.csv
+│   └── processed/
+│       └── processed_data.csv
+│
+├── figures/
+│   ├── boxplots/
+│   ├── histograms/
+│   ├── ui_screenshots/
+│   │   ├── dashboard.png
+│   │   ├── prediction_page.png
+│   │   ├── visualization_page1.png
+│   │   ├── visualization_page2.png
+│   │   └── about_page.png
+│   ├── correlation_heatmap.png
+│   ├── machine_failure.png
+│   ├── pairplot.png
+│   └── scatterplot.png
+│
+├── requirements.txt
+└── README.md
+```
 
-3 Failure Prediction Model
+---
 
-Algorithm used:
+# 📸 Dashboard Preview
 
-✔ Random Forest Classifier
+## Dashboard Overview
 
-Why?
+![Dashboard](figures/ui_screenshots/dashboard.png)
 
-Handles non-linear sensor relationships
+Displays:
 
-Robust to noise
+- Dataset preview
+- Data summary
+- Column information
+- Missing values
 
-Works well with high-dimensional engineered features
+---
 
-This model predicts:
+## Prediction Dashboard
 
-Failure Probability (0–1)
+![Prediction](figures/ui_screenshots/prediction_page.png)
 
-Failure Prediction (0 or 1)
+Displays:
 
-4 Anomaly Detection
+- Failure probability
+- Failure prediction
+- Anomaly score
+- KPI metrics
+- Prediction trend
+- Downloadable prediction results
 
-Model used:
+---
 
-✔ Isolation Forest
+## Visualization Dashboard
 
-Detects unusual patterns in:
+### Sensor Distribution
 
-Torque
+![Visualization 1](figures/ui_screenshots/visualization_page1.png)
 
-RPM
+### Sensor Relationship
 
-Temperature
+![Visualization 2](figures/ui_screenshots/visualization_page2.png)
 
-Tool wear
+Provides interactive visual analysis of:
+
+- Temperature distribution
+- RPM vs Torque relationship
+- Sensor behavior
+- Data exploration
+
+---
+
+## About Project
+
+![About](figures/ui_screenshots/about_page.png)
+
+Summarizes:
+
+- Project objective
+- Machine learning approach
+- Feature engineering
+- Dashboard functionality
+
+---
+
+# ⚙️ Machine Learning Workflow
+
+```text
+Raw Sensor Data
+        │
+        ▼
+Data Cleaning
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Random Forest Pipeline
+        │
+        ▼
+Failure Probability Prediction
+        │
+        ▼
+Isolation Forest
+        │
+        ▼
+Anomaly Detection
+        │
+        ▼
+Interactive Streamlit Dashboard
+```
+
+---
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+Ensure the following tools are installed:
+
+- Python **3.12+**
+- Git
+- pip
+- Jupyter Notebook (optional)
+- Streamlit
+
+---
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/Predictive_Maintenance_Project.git
+
+cd Predictive_Maintenance_Project
+```
+
+---
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+Activate it:
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Configure Environment Variables (Optional)
+
+If needed, create a `.env` file in the project root:
+
+```env
+MODEL_PATH=models/Final_Failure_model.pkl
+ISO_MODEL_PATH=models/Isolation_Forest_Model.pkl
+```
+
+(Currently, this project does not require environment variables.)
+
+---
+
+### 5. Launch the application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 💡 Usage
+
+### Workflow
+
+1. Launch the Streamlit application.
+2. Upload the processed sensor CSV dataset.
+3. Navigate between dashboard pages.
+4. Generate machine failure predictions.
+5. Analyze anomalies and sensor trends.
+6. Download prediction results.
+
+---
+
+## Example Command
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 📊 Models Used
+
+## Random Forest Classifier
+
+Purpose:
+
+- Predict machine failure probability
 
 Outputs:
 
-Anomaly Score
+- Failure Probability
+- Failure Prediction
 
-Anomaly Flag (0 = normal, 1 = anomaly)
+---
 
-How to Run the App (Streamlit UI)
+## Isolation Forest
 
-1 Install dependencies
+Purpose:
 
-pip install -r requirements.txt
+- Detect abnormal sensor behavior
 
+Outputs:
 
-2 Run the Streamlit UI
+- Anomaly Score
+- Anomaly Flag
 
-streamlit run app.py
+---
 
+# 📈 Feature Engineering
 
-3 Upload a processed CSV
+Additional features created include:
 
-The UI will automatically show:
+- Temperature Difference
+- Torque Speed
+- Torque per RPM
+- Absolute Z-score Features
+- Tool Wear Category
+- Temperature × Tool Wear Interaction
 
-Failure probability
+These engineered features improve the predictive capability of the machine learning model.
 
-Failure prediction
+---
 
-Anomaly score
+# 🗺️ Roadmap
 
-Visual insights
+## Completed
 
-Downloadable output CSV
+- [x] Exploratory Data Analysis
+- [x] Machine Learning Pipeline
+- [x] Interactive Streamlit Dashboard
 
-Key Features
+## Planned Improvements
 
-✔ End-to-End System
+- [ ] Support prediction directly from raw sensor data
+- [ ] Deploy application to Streamlit Cloud or AWS
+- [ ] Add real-time IoT sensor streaming support
 
-From raw data → model training → UI deployment.
+---
 
-✔ Real-Time Predictions
+# 📋 Future Improvements
 
-Uses full preprocessing pipeline internally
+- Deep Learning (LSTM)
+- Explainable AI (SHAP)
+- Docker support
+- CI/CD pipeline
+- REST API with FastAPI
+- Cloud deployment
+- Live sensor monitoring
 
-Works directly on processed dataset
+---
 
-Shows high-risk points
+# 🤝 Contributing
 
-✔ Industrial-Level Insights
+Contributions are welcome.
 
-Flag anomalies
+If you'd like to contribute:
 
-View RPM–Torque behavior
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Submit a Pull Request.
 
-Analyze temperature distribution
+Please follow clean coding practices and include documentation for any significant changes.
 
-✔ Complete Explainability
+---
 
-Every feature and step is well-documented in the notebook.
-✔ Friendly UI
+# 📄 License
 
-A clean, interactive dashboard presenting:
+This project is licensed under the **MIT License**.
 
-Dataset overview
+See the `LICENSE` file for more information.
 
-ML predictions
+---
 
-Anomaly detection
+# 👨‍💻 Author
 
-Visual analytics
+**Muhammed Hijas**
 
-Goal of the Project
+Mechatronics Engineering Graduate  
+Aspiring Data Scientist | Industrial AI | Machine Learning | Data Analytics
 
+- LinkedIn: https://www.linkedin.com/in/muhammedhijas2004
+- GitHub: https://github.com/yourusername
 
-This system helps industries achieve:
+---
 
+<div align="center">
 
-Early detection of machine failure
+⭐ If you found this project useful, consider giving it a star!
 
-Reduced downtime
-
-Better maintenance planning
-
-Increased reliability of operations
-
-
-Technologies Used
-
-
-| Category      | Tools                           |
-| ------------- | ------------------------------- |
-| Programming   | Python                          |
-| ML Models     | Random Forest, Isolation Forest |
-| Visualization | Matplotlib, Seaborn             |
-| UI            | Streamlit                       |
-| Packaging     | Joblib                          |
-| Data          | Pandas, NumPy                   |
-
-
-
-Future Improvements
-
-Allow raw sensor CSV prediction (auto-run feature engineering)
-
-Add LSTM-based sequence modeling
-
-Deploy to Cloud (AWS / Streamlit Cloud)
-
-Add real-time Kafka streaming support
-
-
-Author
-
-Muhammed Hijas
-
-Mechatronics Engineer | Data Science & Machine Learning Trainee
-
-muhammedhijas04@gmail.com
+</div>
