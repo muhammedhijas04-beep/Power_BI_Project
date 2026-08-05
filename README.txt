@@ -1,22 +1,8 @@
-<div align="center">
+
 
 # 🔧 Predictive Maintenance System
 
 > **End-to-end Machine Failure Prediction and Anomaly Detection using Machine Learning with an Interactive Streamlit Dashboard.**
-
-<!-- Replace with your banner -->
-![Project Banner](figures/ui_screenshots/banner.png)
-
-![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit)
-![License](https://img.shields.io/badge/License-MIT-green)
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen)
-![Build](https://img.shields.io/badge/Build-Passing-success)
-
-</div>
-
----
 
 # 📖 Overview
 
