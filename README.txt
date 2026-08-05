@@ -86,7 +86,6 @@ Predictive_Maintenance_Project/
 
 ## Dashboard Overview
 
-![Dashboard](figures/ui_screenshots/dashboard.png)
 
 Displays:
 
@@ -99,7 +98,7 @@ Displays:
 
 ## Prediction Dashboard
 
-![Prediction](figures/ui_screenshots/prediction_page.png)
+
 
 Displays:
 
@@ -116,11 +115,11 @@ Displays:
 
 ### Sensor Distribution
 
-![Visualization 1](figures/ui_screenshots/visualization_page1.png)
+
 
 ### Sensor Relationship
 
-![Visualization 2](figures/ui_screenshots/visualization_page2.png)
+
 
 Provides interactive visual analysis of:
 
@@ -133,7 +132,6 @@ Provides interactive visual analysis of:
 
 ## About Project
 
-![About](figures/ui_screenshots/about_page.png)
 
 Summarizes:
 
