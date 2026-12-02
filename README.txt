@@ -338,44 +338,16 @@ These engineered features improve the predictive capability of the machine learn
 - Cloud deployment
 - Live sensor monitoring
 
----
-
-# 🤝 Contributing
-
-Contributions are welcome.
-
-If you'd like to contribute:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Submit a Pull Request.
-
-Please follow clean coding practices and include documentation for any significant changes.
-
----
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
-See the `LICENSE` file for more information.
-
----
 
 # 👨‍💻 Author
 
 **Muhammed Hijas**
 
-Mechatronics Engineering Graduate  
-Aspiring Data Scientist | Industrial AI | Machine Learning | Data Analytics
-
 - LinkedIn: https://www.linkedin.com/in/muhammedhijas2004
-- GitHub: https://github.com/yourusername
 
 ---
 
-<div align="center">
+
 
 ⭐ If you found this project useful, consider giving it a star!
 
