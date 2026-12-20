@@ -187,17 +187,11 @@ Ensure the following tools are installed:
 
 ## Installation
 
-### 1. Clone the repository
 
-```bash
-git clone https://github.com/yourusername/Predictive_Maintenance_Project.git
-
-cd Predictive_Maintenance_Project
-```
 
 ---
 
-### 2. Create a virtual environment
+### 1. Create a virtual environment
 
 ```bash
 python -m venv venv
@@ -219,7 +213,7 @@ source venv/bin/activate
 
 ---
 
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -227,7 +221,7 @@ pip install -r requirements.txt
 
 ---
 
-### 4. Configure Environment Variables (Optional)
+### 3. Configure Environment Variables (Optional)
 
 If needed, create a `.env` file in the project root:
 
@@ -240,7 +234,7 @@ ISO_MODEL_PATH=models/Isolation_Forest_Model.pkl
 
 ---
 
-### 5. Launch the application
+### 4. Launch the application
 
 ```bash
 streamlit run app.py
